@@ -1,2 +1,2 @@
 ### GET All tasks
-GET http://localhost:4000/task
+GET http://localhost:4000/tasks
