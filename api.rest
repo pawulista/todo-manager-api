@@ -1,0 +1,11 @@
+### Get all tasks
+GET http://localhost:3000/task
+
+### Create a task
+POST http://localhost:3000/task
+Content-Type: application/json
+
+{
+  "title": "Learn Express",
+  "status": "pending"
+}
